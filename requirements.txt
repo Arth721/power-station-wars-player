@@ -1,2 +1,0 @@
-pyserial>=3.5     # required: the station's link to the host
-numpy>=1.24       # optional: the game's music (without it the game is silent)

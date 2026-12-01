@@ -1,2 +1,2 @@
-*.bat text eol=crlf
-*.sh text eol=lf
+# Stored byte for byte, as on the PC that made it (a vendored toolchain, .bat files)
+* -text

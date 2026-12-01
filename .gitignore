@@ -1,3 +1,20 @@
+# Build output: build.bat / simulate.bat make these from the sources
+projects2026_arm/**/Main.elf
+projects2026_arm/**/Main.hex
+projects2026_arm/**/Main.bin
+projects2026_arm/**/Main.map
+projects2026_arm/**/*.o
+# Host test programs (host/*.c built with the PC's gcc)
+projects2026_arm/**/host/*.dll
+projects2026_arm/**/host/*.so
+projects2026_arm/**/host/*.exe
+projects2026_arm/**/arena/*.dll
+projects2026_arm/**/arena/*.so
+# Python
 __pycache__/
 *.pyc
 .venv/
+# Wokwi licence keys are per-user credentials: never commit them
+wokwi*licence*
+wokwi*license*
+*.wokwi-license
